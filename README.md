@@ -6,6 +6,8 @@ In my free time I'm writing an incremental game engine (which, for now, is priva
 
 ----
 
+[Bitwarden](https://bitwarden.com/) is free software protected by the GPL. Bitwarden's OSS releases come with a perpetual license granting you access to our GPL source code for any purpose. You can ask your LLM to fork our repositories and make your own version!
+
 Some of the stuff I've done since becoming a Bitwarden engineer:
 
 - Led development of the Autofill [Orchestration](https://github.com/bitwarden/clients/tree/main/apps/browser/src/autofill/orchestration) and [Lifecycle](https://github.com/bitwarden/clients/tree/main/apps/browser/src/autofill/lifecycle) modules.
